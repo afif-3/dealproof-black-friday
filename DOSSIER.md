@@ -34,6 +34,11 @@ bar, and every card says which type it uses.
 | 18 | Sony WF-1000XM6 Earbuds — Black | Amazon | $248.00 | $329.99 | 25% | list | 2026-11-28 08:20 | WIRED: "$248 ($82 off)"; CNN Underscored: "best-ever discount"; earbuds.com verified 2026-11-25: $248.00 vs $329.99 MSRP |
 | 19 | Apple AirPods Max 2 | Amazon | $419.00 | $549.00 | 24% | list | 2026-11-28 08:21 | CNN Underscored: "$419 at Amazon … $20 shy of the lowest price ever"; PickOryx price check 2026-11-27 19:13 PST: $419.00, list $549.00 |
 | 20 | Apple MacBook Air 13" (M5, 16GB / 512GB) | Amazon | $999.00 | $1,299.00 | 23% | list | 2026-11-28 08:22 | AppleInsider price guide, updated 2026-11-28 03:14 UTC: best price $999.00 at Amazon, MSRP $1,299 |
+| 21 | DeWalt 20V Max 2.0Ah Battery 2-Pack (DCB203-2) | Home Depot | $79.00 | $169.00 | 53% | list | 2026-11-28 10:33 | Home Depot product page: "$79.00, $169.00, Save $90.00 (53%)"; PopSci's Home Depot roundup (prices rechecked at the store 26 Nov): $79, was $169 |
+| 22 | DeWalt Atomic 20V Max Compact Drill/Driver Kit (DCD794D1) | Home Depot | $99.00 | $179.00 | 45% | list | 2026-11-28 10:33 | Home Depot product page: "$99.00, $179.00, Save $80.00 (45%)"; PopSci and Bob Vila both list the kit at $99 / $179 |
+| 23 | DeWalt 20V Max Brushless Oscillating Multi-Tool Kit (DCS356M1) | Home Depot | $99.00 | $199.00 | 50% | list | 2026-11-28 10:33 | Home Depot product page: "$99.00, $199.00, Save $100.00 (50%)"; PopSci: half price with tool, charger and 4.0Ah battery |
+| 24 | Samsung Galaxy Tab S10 Lite 128GB | Amazon | $300.00 | $400.00 | 25% | list | 2026-11-28 10:33 | 9to5Toys Black Friday hub, crawled 2026-11-28 10:29 UTC: $300, reg $400; the same $300 / $400 in 9to5Toys' sale roundup |
+| 25 | Amazon Fire TV Stick 4K (Newest Model) | Amazon | $19.99 | $59.99 | 67% | list | 2026-11-28 10:34 | PCWorld's Amazon deals guide, updated 2026-11-27: "now $19.99, was $59.99 (lowest price ever)"; 9to5Toys, 27 Nov: "Buy for $20 (Reg. $60)" |
 
 ## Checked and dropped
 
@@ -53,10 +58,10 @@ Honesty cuts both ways — these were researched and **excluded**:
 ## Method
 
 1. Sweep same-day, editor-checked roundups (CNN Underscored, WIRED, 9to5Toys,
-   MacRumors, AppleInsider's price guide) for candidate deals with
-   non-trivial discounts.
+   MacRumors, AppleInsider's price guide, PCWorld, Popular Science) for
+   candidate deals with non-trivial discounts.
 2. Open the store's product page for each candidate; record sale price,
    reference price and its type, and the UTC check time.
 3. Drop anything that cannot be verified, moved on re-check, or is a token
-   discount. What survives is the catalogue above — 20 deals, 4 stores,
+   discount. What survives is the catalogue above — 25 deals, 5 stores,
    5 categories.
